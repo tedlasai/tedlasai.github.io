@@ -1,3 +1,5 @@
+- date: 2026-12-11
+  content: 'New preprint: <a href="https://modisp.github.io/">MOD-ISP: A Modular, Open, and Differentiable Image Signal Processor</a>, a 17-stage DNG-compliant ISP in PyTorch (<code>pip install modisp</code>).'
 - date: 2026-12-04
   content: 'I was selected as a finalist in the University of Toronto <a href="https://www.youtube.com/watch?v=DSCBLvqTf5Q">Five Minute Research Talk (5MRT) competition</a>! Watch my talk, "Generating the Past, Present, and Future from a Motion-Blurred Image."'
 - date: 2026-08-07

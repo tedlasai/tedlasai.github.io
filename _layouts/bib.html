@@ -72,11 +72,11 @@
     {% endif %}
 
     <div class="pub-links">
-      {% if entry.abstract %}<a class="abstract pub-link" role="button">abs</a>{% endif %}
-      {% if entry.arxiv %}<a href="http://arxiv.org/abs/{{ entry.arxiv }}" class="pub-link" target="_blank">arxiv</a>{% endif %}
       {% if entry.html %}
         <a href="{% if entry.html contains '://' %}{{ entry.html }}{% else %}/publications/{{ entry.html }}{% endif %}" class="pub-link" target="_blank">project</a>
       {% endif %}
+      {% if entry.abstract %}<a class="abstract pub-link" role="button">abs</a>{% endif %}
+      {% if entry.arxiv %}<a href="http://arxiv.org/abs/{{ entry.arxiv }}" class="pub-link" target="_blank">arxiv</a>{% endif %}
       {% if entry.pdf %}
         <a href="{% if entry.pdf contains '://' %}{{ entry.pdf }}{% else %}{{ entry.pdf | prepend: '/assets/pdf/' | relative_url }}{% endif %}" class="pub-link" target="_blank">pdf</a>
       {% endif %}

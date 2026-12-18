@@ -458,6 +458,13 @@ footer.sticky-bottom {
 
 .publications {
   margin-top: 2rem;
+  .pub-heading {
+    display: flex;
+    align-items: baseline;
+    gap: 0.75rem;
+    h2 { margin-bottom: 0.75rem; }
+  }
+  .pub-toggle { background: none; }
   h1 {
     color: var(--global-theme-color);
     font-size: 1.75rem;

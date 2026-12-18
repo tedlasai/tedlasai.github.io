@@ -1,4 +1,28 @@
 <div class="publications">
-  <h2>selected publications</h2>
-  {% bibliography -f papers -q @*[selected=true]* %}
+  <div class="pub-heading">
+    <h2 id="pub-heading-title">selected publications</h2>
+    <button type="button" class="pub-link pub-toggle" id="pub-toggle" aria-expanded="false" aria-controls="pubs-all">see all</button>
+  </div>
+  <div id="pubs-selected">
+    {% bibliography -f papers -q @*[selected=true]* %}
+  </div>
+  <div id="pubs-all" hidden>
+    {% bibliography -f papers %}
+  </div>
 </div>
+<script>
+  (function () {
+    var btn = document.getElementById('pub-toggle');
+    var sel = document.getElementById('pubs-selected');
+    var all = document.getElementById('pubs-all');
+    var title = document.getElementById('pub-heading-title');
+    btn.addEventListener('click', function () {
+      var showAll = all.hidden;
+      all.hidden = !showAll;
+      sel.hidden = showAll;
+      title.textContent = showAll ? 'all publications' : 'selected publications';
+      btn.textContent = showAll ? 'show selected' : 'see all';
+      btn.setAttribute('aria-expanded', showAll ? 'true' : 'false');
+    });
+  })();
+</script>
